@@ -1,4 +1,4 @@
-# Hi, I'm Rusheel 👋
+# Hi, I'm Rusheek 👋
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+AI-powered+experiences;Turning+ideas+into+real+products;Exploring+agents%2C+RAG%2C+and+automation;Making+complex+systems+feel+simple)](https://git.io/typing-svg)
 
