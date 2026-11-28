@@ -1,111 +1,61 @@
-# Hi, I'm Rusheek 👋
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+AI-powered+experiences;Turning+ideas+into+real+products;Exploring+agents%2C+RAG%2C+and+automation;Making+complex+systems+feel+simple)](https://git.io/typing-svg)
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:0F172A,100:2563EB&text=Rusheekb&fontSize=45&fontColor=FFFFFF&animation=twinkling&fontAlignY=38"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1020,45:312E81,100:2563EB&text=Rusheek%20B.%20%20%E2%9C%A8&fontSize=48&fontColor=F8FAFC&fontAlignY=38&animation=twinkling" alt="Animated indigo and blue header" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20%26%20RAG-Agentic%20Systems-7C3AED?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-</p>
-
-> I build practical applications where AI meets real-world problems—turning messy information into useful, understandable products.
-
-## 🚀 Featured Creations
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/Rusheekb/learn2lead-assistant">Learn2Lead AI Assistant</a></h3>
-      <p>An agentic RAG assistant built for an online tutoring platform.</p>
-      <p>Amazon Bedrock · Nova 2 Lite · Hybrid Search · 98% evaluation accuracy</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧾 <a href="https://github.com/Rusheekb/irs-tax-rag-bot">IRS Tax RAG Bot</a></h3>
-      <p>A cited, guarded chatbot for explaining U.S. tax rules.</p>
-      <p>Amazon Bedrock · RAG · IRS Publications · Guardrails</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗺️ <a href="https://github.com/Rusheekb/RepoAtlas">RepoAtlas</a></h3>
-      <p>Interactive maps and plain-English guides that make unfamiliar codebases approachable.</p>
-      <p>TypeScript · AI explanations · Browser-based</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌌 <a href="https://github.com/Rusheekb/SameSky">SameSky</a></h3>
-      <p>Real-time mini-games that help long-distance couples stay connected.</p>
-      <p>JavaScript · Multiplayer · Drawing · Stories</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💳 <a href="https://github.com/Rusheekb/chase-points-optimizer">Chase Points Optimizer</a></h3>
-      <p>Analyzes spending categories and recommends cards to maximize rewards.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/Rusheekb/wheel-strategy-analyzer">Wheel Strategy Analyzer</a></h3>
-      <p>A research tool designed to reduce the time needed to analyze options strategies.</p>
-    </td>
-  </tr>
-</table>
-
-## 🧩 What I Work With
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,html,css,fastapi,docker,kubernetes,aws&perline=5" />
-</p>
-
-```text
-AI & RAG             ████████████████████░░  90%
-Full-stack apps      ███████████████████░░░  85%
-Workflow automation  ████████████████░░░░░░  80%
-Finance tools        ███████████████░░░░░░░░  72%
-Developer tooling    ██████████████████░░░░░  82%
-```
-
-## 🌱 Current Interests
-
-- Agentic AI and tool-using applications
-- Retrieval systems and evaluation
-- Cloud-native AI architecture
-- Workflow orchestration
-- Developer tools that explain complexity
-- Turning data and finance insights into better decisions
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rusheekb&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rusheekb&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=818CF8&center=true&vCenter=true&width=760&lines=Software+engineer+building+useful+things;AI+%C2%B7+RAG+%C2%B7+full-stack+products;From+messy+problems+to+thoughtful+software" alt="Software engineering focus: AI, RAG, and full-stack products" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rusheekb&theme=tokyonight&hide_border=true"/>
+  <a href="https://github.com/Rusheekb"><img src="https://avatars.githubusercontent.com/u/69225274?v=4" width="88" alt="Rusheek's GitHub profile avatar" /></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rusheekb&theme=tokyo-night&hide_border=true&area=true"/>
+  <a href="https://github.com/Rusheekb?tab=repositories"><img src="https://img.shields.io/badge/Explore-my%20projects-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" /></a>
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Full--Stack-7C3AED?style=for-the-badge" alt="AI and full-stack focus" />
 </p>
 
-## 🐍 Contribution Snake
+## Hey, I'm Rusheek 👋
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rusheekb/Rusheekb/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rusheekb/Rusheekb/output/github-contribution-grid-snake.svg">
-  <img alt="Animated contribution graph" src="https://raw.githubusercontent.com/Rusheekb/Rusheekb/output/github-contribution-grid-snake.svg">
-</picture>
+I build practical software that makes complex information easier to use—from AI-powered search and workflow tooling to interactive products. I care about useful features, thoughtful engineering, and validating that a system works.
+
+**Currently focused on:** AI applications · retrieval and evaluation · full-stack development · cloud workflows
+
+## Selected projects
+
+| Project | What it does | Engineering highlights |
+| --- | --- | --- |
+| [Learn2Lead AI Assistant](https://github.com/Rusheekb/learn2lead-assistant) | AI assistant for a live online tutoring platform | Amazon Bedrock (Nova 2 Lite), hybrid BM25 + embedding search, offline CI tests; **98% accuracy on a 32-question evaluation** |
+| [Mini Workflow Platform](https://github.com/Rusheekb/mini-workflow-platform) | Turns YAML workflow specs into validated, generated Airflow DAGs | FastAPI · React · Docker/Kubernetes · AWS |
+| [IRS Tax RAG Bot](https://github.com/Rusheekb/irs-tax-rag-bot) | Answers U.S. tax questions from IRS publications | Amazon Bedrock · retrieval-augmented generation · citations · guardrails · evaluation |
+| [RepoAtlas](https://github.com/Rusheekb/RepoAtlas) | Makes unfamiliar codebases easier to explore with interactive maps and guided explanations | TypeScript · browser-based · optional AI explanations |
+| [SameSky](https://github.com/Rusheekb/SameSky) | Real-time mini-games for long-distance couples | JavaScript · multiplayer · shared drawing and stories |
+
+## Tools I use
 
 <p align="center">
-  <i>Building, learning, and shipping one commit at a time.</i>
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,fastapi,html,css,docker,kubernetes,aws&perline=5" alt="Python, TypeScript, JavaScript, React, FastAPI, HTML, CSS, Docker, Kubernetes, and AWS" />
+</p>
+
+**Languages & frameworks:** Python, TypeScript, JavaScript, React, FastAPI  
+**AI & data:** Amazon Bedrock, RAG, hybrid search, evaluation  
+**Infrastructure:** AWS, Docker, Kubernetes, CI
+
+## What I’m exploring
+
+- Agentic AI and reliable tool-using applications
+- Retrieval quality, citations, and evaluation
+- Cloud-native systems and workflow orchestration
+- Developer tools that make complex codebases approachable
+
+<p align="center">
+  <a href="https://github.com/Rusheekb?tab=repositories"><strong>Browse my repositories →</strong></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563EB,100:0F172A"/>
+  <sub>Building, learning, and shipping one thoughtful iteration at a time.</sub>
 </p>
-```
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2563EB,100:0B1020" alt="Blue animated footer" />
+</p>
