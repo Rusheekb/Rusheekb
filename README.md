@@ -1,18 +1,14 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1020,45:312E81,100:2563EB&text=Rusheek%20B.%20%20%E2%9C%A8&fontSize=48&fontColor=F8FAFC&fontAlignY=38&animation=twinkling" alt="Animated indigo and blue header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:17120F,45:7C2D12,100:F97316&text=Rusheek%20B.%20%20%E2%9C%A8&fontSize=48&fontColor=FFF7ED&fontAlignY=38&animation=twinkling" alt="Animated warm orange header" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=818CF8&center=true&vCenter=true&width=760&lines=Software+engineer+building+useful+things;AI+%C2%B7+RAG+%C2%B7+full-stack+products;From+messy+problems+to+thoughtful+software" alt="Software engineering focus: AI, RAG, and full-stack products" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=FB923C&center=true&vCenter=true&width=760&lines=Software+engineer+building+useful+things;AI+%C2%B7+RAG+%C2%B7+full-stack+products;From+messy+problems+to+thoughtful+software" alt="Software engineering focus: AI, RAG, and full-stack products" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rusheekb"><img src="https://avatars.githubusercontent.com/u/69225274?v=4" width="88" alt="Rusheek's GitHub profile avatar" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Rusheekb?tab=repositories"><img src="https://img.shields.io/badge/Explore-my%20projects-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" /></a>
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Full--Stack-7C3AED?style=for-the-badge" alt="AI and full-stack focus" />
+  <a href="https://github.com/Rusheekb?tab=repositories"><img src="https://img.shields.io/badge/Explore-my%20projects-EA580C?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" /></a>
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Full--Stack-F97316?style=for-the-badge&logoColor=white" alt="AI and full-stack focus" />
 </p>
 
 ## Hey, I'm Rusheek 👋
@@ -57,5 +53,5 @@ I build practical software that makes complex information easier to use—from A
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2563EB,100:0B1020" alt="Blue animated footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:F97316,100:17120F" alt="Orange animated footer" />
 </p>
