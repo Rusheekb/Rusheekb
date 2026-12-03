@@ -1,57 +1,64 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:17120F,45:7C2D12,100:F97316&text=Rusheek%20B.%20%20%E2%9C%A8&fontSize=48&fontColor=FFF7ED&fontAlignY=38&animation=twinkling" alt="Animated warm orange header" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=FB923C&center=true&vCenter=true&width=760&lines=Software+engineer+building+useful+things;AI+%C2%B7+RAG+%C2%B7+full-stack+products;From+messy+problems+to+thoughtful+software" alt="Software engineering focus: AI, RAG, and full-stack products" />
-</p>
+# Hey, I'm Rusheek 👋
 
-<p align="center">
-  <a href="https://github.com/Rusheekb?tab=repositories"><img src="https://img.shields.io/badge/Explore-my%20projects-EA580C?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" /></a>
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Full--Stack-F97316?style=for-the-badge&logoColor=white" alt="AI and full-stack focus" />
-</p>
+### Software Developer · Building what's next
 
-## Hey, I'm Rusheek 👋
+**BUILD · LEARN · INNOVATE**
 
-I build practical software that makes complex information easier to use—from AI-powered search and workflow tooling to interactive products. I care about useful features, thoughtful engineering, and validating that a system works.
+I enjoy turning ideas into useful software, strengthening my engineering fundamentals, and exploring how AI can make applications more capable.
 
-**Currently focused on:** AI applications · retrieval and evaluation · full-stack development · cloud workflows
+[![GitHub](https://img.shields.io/badge/GitHub-rusheekb-181717?style=for-the-badge&logo=github)](https://github.com/rusheekb)
 
-## Selected projects
+</div>
 
-| Project | What it does | Engineering highlights |
-| --- | --- | --- |
-| [Learn2Lead AI Assistant](https://github.com/Rusheekb/learn2lead-assistant) | AI assistant for a live online tutoring platform | Amazon Bedrock (Nova 2 Lite), hybrid BM25 + embedding search, offline CI tests; **98% accuracy on a 32-question evaluation** |
-| [Mini Workflow Platform](https://github.com/Rusheekb/mini-workflow-platform) | Turns YAML workflow specs into validated, generated Airflow DAGs | FastAPI · React · Docker/Kubernetes · AWS |
-| [IRS Tax RAG Bot](https://github.com/Rusheekb/irs-tax-rag-bot) | Answers U.S. tax questions from IRS publications | Amazon Bedrock · retrieval-augmented generation · citations · guardrails · evaluation |
-| [RepoAtlas](https://github.com/Rusheekb/RepoAtlas) | Makes unfamiliar codebases easier to explore with interactive maps and guided explanations | TypeScript · browser-based · optional AI explanations |
-| [SameSky](https://github.com/Rusheekb/SameSky) | Real-time mini-games for long-distance couples | JavaScript · multiplayer · shared drawing and stories |
+---
 
-## Tools I use
+## 👨‍💻 About Me
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,fastapi,html,css,docker,kubernetes,aws&perline=5" alt="Python, TypeScript, JavaScript, React, FastAPI, HTML, CSS, Docker, Kubernetes, and AWS" />
-</p>
+- I'm focused on becoming a stronger, well-rounded software developer.
+- I enjoy building practical applications and learning how the systems behind them work.
+- I'm exploring AI engineering alongside software development.
+- I believe in understanding the code I ship—not just getting an application to work.
 
-**Languages & frameworks:** Python, TypeScript, JavaScript, React, FastAPI  
-**AI & data:** Amazon Bedrock, RAG, hybrid search, evaluation  
-**Infrastructure:** AWS, Docker, Kubernetes, CI
+## 🧰 Technologies
 
-## What I’m exploring
+**Languages**
 
-- Agentic AI and reliable tool-using applications
-- Retrieval quality, citations, and evaluation
-- Cloud-native systems and workflow orchestration
-- Developer tools that make complex codebases approachable
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-<p align="center">
-  <a href="https://github.com/Rusheekb?tab=repositories"><strong>Browse my repositories →</strong></a>
-</p>
+**Frameworks & Tools**
 
-<p align="center">
-  <sub>Building, learning, and shipping one thoughtful iteration at a time.</sub>
-</p>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:F97316,100:17120F" alt="Orange animated footer" />
-</p>
+## 🚀 Featured Projects
+
+### [Learn2Lead](https://learn2lead.vercel.app/)
+A virtual K–12 tutoring platform designed to connect students with learning support and help tutors deliver online instruction.
+
+### Bynge
+A social movie and TV-show ranking app concept built around head-to-head comparisons, personalized rankings, and discovering how friends' tastes match.
+
+## 📚 Learning & Credentials
+
+- Harvard CS50P — Introduction to Programming with Python
+- AWS Certified Cloud Practitioner
+- Continuing to deepen my programming, software design, and AI engineering skills
+
+## 🤝 Connect
+
+- GitHub: [@rusheekb](https://github.com/rusheekb)
+
+---
+
+<div align="center">
+
+*Always building. Always learning.*
+
+</div>
