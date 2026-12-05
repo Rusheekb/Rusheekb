@@ -1,6 +1,3 @@
-<div align="center">
-  <img src="banner.png" width="100%" />
-</div>
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:17120F,45:7C2D12,100:F97316&text=Rusheek%20B.%20%20%E2%9C%A8&fontSize=48&fontColor=FFF7ED&fontAlignY=38&animation=twinkling" alt="Animated warm orange header" />
 </p>
